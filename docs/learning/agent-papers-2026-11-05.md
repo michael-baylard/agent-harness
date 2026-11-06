@@ -1,6 +1,6 @@
 # Two agent papers — 5 Nov 2026
 
-Links he sent. The two arXiv papers are public. The two Confluence pages are company internal. The full notes on those pages are in the private `personal-pc` repo at `data/learning-intel/from-agent-papers-2026-11-05.md`.
+Links he sent. The two arXiv papers are public. 
 
 | Share | Link |
 |---|---|
