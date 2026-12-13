@@ -55,18 +55,21 @@
       "note": "doubles above 200k prompt"
     },
     "openai/gpt-oss-20b": {
-      "in": 0.075,
-      "out": 0.3,
-      "via": "groq"
+      "in": 0.17,
+      "out": 0.36,
+      "via": "groq",
+      "note": "console.groq.com/docs/models, prices raised 2026-12-01"
     },
     "openai/gpt-oss-120b": {
-      "in": 0.15,
-      "out": 0.6,
-      "via": "groq"
+      "in": 0.33,
+      "out": 0.71,
+      "via": "groq",
+      "note": "console.groq.com/docs/models, prices raised 2026-12-01"
     },
     "MiniMax-M3": {
       "in": 0.3,
-      "out": 1.2
+      "out": 1.2,
+      "note": "platform.minimax.io/docs/guides/pricing-paygo"
     },
     "MiniMax-M2.7-highspeed": {
       "in": 0.6,
@@ -121,6 +124,22 @@
       "out": 0,
       "via": "llama.cpp",
       "note": "IQ 60% (runs out of tokens while thinking); avoid"
+    },
+    "qwen3.8-27b": {
+      "in": 0.8,
+      "out": 4.0,
+      "via": "groq",
+      "note": "console.groq.com/docs/models, prices raised 2026-12-01"
+    },
+    "MiniMax-M3.1-Flash": {
+      "in": 0.15,
+      "out": 0.6,
+      "note": "platform.minimax.io/docs/guides/pricing-paygo"
+    },
+    "MiniMax-M4": {
+      "in": 0.8,
+      "out": 3.1,
+      "note": "platform.minimax.io/docs/guides/pricing-paygo"
     }
   },
   "harness_task_defaults": {
@@ -130,7 +149,7 @@
     "pr-review": "openai/gpt-oss-120b",
     "gate-typed-decision": "jev-1.13.0",
     "volume-classify": "openai/gpt-oss-20b",
-    "json-extract": "openai/gpt-oss-120b",
+    "json-extract": "openai/gpt-oss-20b",
     "search-synth": "openai/gpt-oss-20b",
     "long-doc": "gemini-3.8-flash",
     "visual-html": "gemini-3.8-flash",
@@ -157,5 +176,28 @@
       "local/qwen3.6-35b-a3b": 95,
       "local/qwen3.5-9b": 60
     }
+  },
+  "eval_2026_12_13": {
+    "set": "105 items from GSM8K, MMLU-Pro, HumanEval, IFEval-style, JSON extraction, AG News; seed 20260101",
+    "passed_of_105": {
+      "local/qwen3.6-35b-a3b (thinking off)": 87,
+      "openai/gpt-oss-20b": 86,
+      "qwen3.8-27b": 86,
+      "local/gpt-oss-20b": 85,
+      "openai/gpt-oss-120b": 85,
+      "MiniMax-M4": 84,
+      "MiniMax-M4-Highspeed": 84,
+      "MiniMax-M3.1-Flash": 83,
+      "MiniMax-M3": 80
+    },
+    "usd_per_1k_tasks": {
+      "openai/gpt-oss-20b": 0.28,
+      "MiniMax-M3": 0.27,
+      "openai/gpt-oss-120b": 0.4,
+      "MiniMax-M3.1-Flash": 0.47,
+      "qwen3.8-27b": 1.86,
+      "MiniMax-M4": 2.58
+    },
+    "note": "All within about 4 points (noise at n=105); math and code are saturated. JSON strict pass 6-8/15 for every model, field recall 0.82-0.89, so validate extracted JSON."
   }
 }

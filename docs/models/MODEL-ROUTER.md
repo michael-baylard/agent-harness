@@ -13,11 +13,11 @@ Defaults live in `cost-catalog.json` → `harness_task_defaults`. Cursor is no l
 | Daily agent / ship | **Claude Code** (Sonnet 5.5) | Claude Pro | plan | **S** |
 | Vague → sharp plan | **Claude Opus 5** (thinking) | Claude Pro | 5 / 25 | A |
 | Multi-file implement | **MiniMax-M3** | MiniMax | 0.30 / 1.20 | **S** |
-| PR review | **gpt-oss-120b** via pr-agent | Groq | 0.15 / 0.60 | **S** |
+| PR review | **gpt-oss-120b** via pr-agent | Groq | 0.33 / 0.71 | **S** |
 | Typed gate (keep/drop, pick source) | **jev-1.13.0**, refuse under 0.60 confidence | TypeSafe | early access | **S** |
-| Volume classify | **gpt-oss-20b** | Groq | 0.075 / 0.30 | **S** |
-| JSON extraction | **gpt-oss-120b** | Groq | 0.15 / 0.60 | **S** |
-| Research fan-out / SERP synth | **gpt-oss-20b** | Groq | 0.075 / 0.30 | **S** |
+| Volume classify | **gpt-oss-20b** | Groq | 0.17 / 0.36 | **S** |
+| JSON extraction (validate the schema, retry once) | **gpt-oss-20b** | Groq | 0.33 / 0.71 | **S** |
+| Research fan-out / SERP synth | **gpt-oss-20b** | Groq | 0.17 / 0.36 | **S** |
 | Wide locate / explore subagent | **fast** (Haiku class) | Claude | 1 / 5 | **S** |
 | Adversarial ship gate | **fast** + deterministic scripts | Claude | low | **S** |
 | Human prose / docs | **md-plain-language** (Sonnet class) | Claude | 2 / 10 | A |
@@ -89,6 +89,22 @@ Google model-card benchmarks — use for **API** routing, not Cursor picker name
 
 Rule: `cursor-rules/subagent-arsenal.mdc` · skill `ship-check`.
 
+## Broader eval (2026-12-13)
+
+105 items from GSM8K, MMLU-Pro, HumanEval, IFEval-style rules, JSON extraction and AG News (seed 20260101).
+
+| Model | Passed /105 | $/1K tasks | Median s |
+|-------|:-----------:|:----------:|:--------:|
+| Qwen3.6-35B-A3B, local, thinking off | 87 | 0 | 6.4 |
+| gpt-oss-20b, Groq | 86 | 0.28 | 0.8 |
+| Qwen3.8-27B, Groq | 86 | 1.86 | 1.7 |
+| gpt-oss-20b, local | 85 | 0 | 7.8 |
+| gpt-oss-120b, Groq | 85 | 0.40 | 1.0 |
+| MiniMax-M4 | 84 | 2.58 | 4.6 |
+| MiniMax-M3.1-Flash | 83 | 0.47 | 2.7 |
+| MiniMax-M3 | 80 | 0.27 | 1.2 |
+
+All models sit within about 4 points, which is noise at this size, and math and code are saturated. So the cheapest fast model, Groq gpt-oss-20b, is the default workhorse. Strict JSON pass was 6-8 of 15 for every model while field recall was 0.82-0.89, so always validate extracted JSON. Groq raised gpt-oss prices on 2026-12-01; the table above uses the new rates.
 ## Local models (Ollama / vLLM)
 
 | Task | Model class | Notes |
