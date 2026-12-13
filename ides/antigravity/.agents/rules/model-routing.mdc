@@ -15,7 +15,8 @@ Full table: `docs/models/MODEL-ROUTER.md` · Prices and worker defaults: `docs/m
 | Implement scoped diff | MiniMax-M3 |
 | Locate / explore | fast subagents |
 | PR review | Groq gpt-oss-120b (pr-agent) |
-| Classify / gate | Jev, then Groq gpt-oss-20b |
+| Typed gate (keep/drop, pick a source) | Jev; refuse under 0.60 confidence |
+| Volume classify | Groq gpt-oss-20b |
 | Ship verify | Scripts + fast adversarial |
 | Schema / SQL | Opus / db-architect |
 | Private or offline | Local gpt-oss-20b |
