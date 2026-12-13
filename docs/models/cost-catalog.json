@@ -1,35 +1,203 @@
 {
-  "as_of": "2026-09-09",
+  "as_of": "2026-12-13",
   "source": "../research/docs/MODEL-INTEL.md and research/data/model-intel/catalog.json",
   "refresh_note": "Re-copy from research repo after refresh_serper.py",
   "prices_usd_per_1m": {
-    "gemini-3.7-flash": {"in": 0.75, "out": 3.75, "note": "intro through 2026-12-31; then 1.50/7.50"},
-    "gemini-3.8-flash": {"in": 0.75, "out": 3.75, "note": "intro through 2026-12-31"},
-    "gemini-3.6-flash": {"in": 1.50, "out": 7.50},
-    "gemini-3.5-flash": {"in": 1.50, "out": 9.00},
-    "gemini-3.5-flash-lite": {"in": 0.30, "out": 2.50},
-    "claude-opus-5": {"in": 5.0, "out": 25.0},
-    "claude-sonnet-5": {"in": 2.0, "out": 10.0},
-    "claude-haiku-4.5": {"in": 1.0, "out": 5.0},
-    "claude-fable-5": {"in": 10.0, "out": 50.0},
-    "gpt-5.6-sol": {"in": 5.0, "out": 30.0},
-    "gpt-5.6-terra": {"in": 2.5, "out": 15.0},
-    "grok-4.6": {"in": 2.0, "out": 6.0, "note": "doubles above 200k prompt"},
-    "openai/gpt-oss-20b": {"in": 0.075, "out": 0.30, "via": "groq"},
-    "openai/gpt-oss-120b": {"in": 0.15, "out": 0.60, "via": "groq"},
-    "MiniMax-M3": {"in": 0.30, "out": 1.20},
-    "MiniMax-M2.7-highspeed": {"in": 0.60, "out": 2.40},
-    "composer-2.5-fast": {"in": 0, "out": 0, "note": "Cursor subscription"},
-    "voyage-4": {"in": 0, "out": 0, "note": "embedding API — see Voyage pricing page"}
+    "gemini-3.7-flash": {
+      "in": 0.75,
+      "out": 3.75,
+      "note": "intro through 2026-12-31; then 1.50/7.50"
+    },
+    "gemini-3.8-flash": {
+      "in": 0.75,
+      "out": 3.75,
+      "note": "intro through 2026-12-31"
+    },
+    "gemini-3.6-flash": {
+      "in": 1.5,
+      "out": 7.5
+    },
+    "gemini-3.5-flash": {
+      "in": 1.5,
+      "out": 9.0
+    },
+    "gemini-3.5-flash-lite": {
+      "in": 0.3,
+      "out": 2.5
+    },
+    "claude-opus-5": {
+      "in": 5.0,
+      "out": 25.0
+    },
+    "claude-sonnet-5": {
+      "in": 2.0,
+      "out": 10.0
+    },
+    "claude-haiku-4.5": {
+      "in": 1.0,
+      "out": 5.0
+    },
+    "claude-fable-5": {
+      "in": 10.0,
+      "out": 50.0
+    },
+    "gpt-5.6-sol": {
+      "in": 5.0,
+      "out": 30.0
+    },
+    "gpt-5.6-terra": {
+      "in": 2.5,
+      "out": 15.0
+    },
+    "grok-4.6": {
+      "in": 2.0,
+      "out": 6.0,
+      "note": "doubles above 200k prompt"
+    },
+    "openai/gpt-oss-20b": {
+      "in": 0.17,
+      "out": 0.36,
+      "via": "groq",
+      "note": "console.groq.com/docs/models, prices raised 2026-12-01"
+    },
+    "openai/gpt-oss-120b": {
+      "in": 0.33,
+      "out": 0.71,
+      "via": "groq",
+      "note": "console.groq.com/docs/models, prices raised 2026-12-01"
+    },
+    "MiniMax-M3": {
+      "in": 0.3,
+      "out": 1.2,
+      "note": "platform.minimax.io/docs/guides/pricing-paygo"
+    },
+    "MiniMax-M2.7-highspeed": {
+      "in": 0.6,
+      "out": 2.4
+    },
+    "composer-2.5-fast": {
+      "in": 0,
+      "out": 0,
+      "note": "Cursor subscription"
+    },
+    "voyage-4-large": {
+      "in": 0.12,
+      "out": 0,
+      "note": "embedding; first 200M tokens free per account; docs.voyageai.com/docs/pricing"
+    },
+    "voyage-4": {
+      "in": 0.06,
+      "out": 0,
+      "note": "embedding; current harness_embeddings and portal tables use it (1024-dim)"
+    },
+    "voyage-4-lite": {
+      "in": 0.02,
+      "out": 0,
+      "note": "embedding; bulk and low-latency retrieval"
+    },
+    "jev-1.13.0": {
+      "in": null,
+      "out": null,
+      "via": "typesafe",
+      "note": "typed-decision gate (TYPESAFE_API_KEY); early access, price not published"
+    },
+    "local/gpt-oss-20b": {
+      "in": 0,
+      "out": 0,
+      "via": "llama.cpp on RTX 3080",
+      "note": "IQ 95%, ~5 s/answer, --n-cpu-moe 8"
+    },
+    "local/qwen3.6-35b-a3b": {
+      "in": 0,
+      "out": 0,
+      "via": "llama.cpp on RTX 3080",
+      "note": "IQ 95%, ~33 s/answer, ~38 tok/s, --n-cpu-moe 30"
+    },
+    "local/qwen3.8-flash-next": {
+      "in": 0,
+      "out": 0,
+      "via": "llama.cpp, streams from SSD",
+      "note": "177B A3B, 87 GB IQ4_XS, 8.3 tok/s gen, 6 tok/s prompt; batch only"
+    },
+    "local/qwen3.5-9b": {
+      "in": 0,
+      "out": 0,
+      "via": "llama.cpp",
+      "note": "IQ 60% (runs out of tokens while thinking); avoid"
+    },
+    "qwen3.8-27b": {
+      "in": 0.8,
+      "out": 4.0,
+      "via": "groq",
+      "note": "console.groq.com/docs/models, prices raised 2026-12-01"
+    },
+    "MiniMax-M3.1-Flash": {
+      "in": 0.15,
+      "out": 0.6,
+      "note": "platform.minimax.io/docs/guides/pricing-paygo"
+    },
+    "MiniMax-M4": {
+      "in": 0.8,
+      "out": 3.1,
+      "note": "platform.minimax.io/docs/guides/pricing-paygo"
+    }
   },
   "harness_task_defaults": {
     "sharpen-plan": "claude-opus-5",
+    "daily-agent": "claude-code (Claude Pro)",
     "implement-bulk": "MiniMax-M3",
-    "visual-html": "gemini-3.8-flash",
-    "volume-classify": "gemini-3.5-flash-lite",
+    "pr-review": "openai/gpt-oss-120b",
+    "gate-typed-decision": "jev-1.13.0",
+    "volume-classify": "openai/gpt-oss-20b",
+    "json-extract": "openai/gpt-oss-20b",
     "search-synth": "openai/gpt-oss-20b",
+    "long-doc": "gemini-3.8-flash",
+    "visual-html": "gemini-3.8-flash",
+    "finance-facts": "claude-sonnet-5",
     "schema": "claude-opus-5",
     "adversarial-ship": "fast-inherit",
-    "cursor-daily": "composer-2.5-fast"
+    "private-offline": "local/gpt-oss-20b",
+    "batch-overnight": "local/qwen3.8-flash-next",
+    "embed-high-value": "voyage-4-large",
+    "embed-default": "voyage-4",
+    "embed-bulk": "voyage-4-lite"
+  },
+  "benchmark_2026_12_13": {
+    "set": "20-question IQ set, 4096-token budget (personal life-ops/local-ai/bench)",
+    "iq_pct": {
+      "claude-sonnet-5": 100,
+      "claude-sonnet-5.5": 100,
+      "claude-opus-5.5": 100,
+      "openai/gpt-oss-120b": 95,
+      "openai/gpt-oss-20b": 95,
+      "MiniMax-M3": 90,
+      "claude-haiku-4.5": 70,
+      "local/gpt-oss-20b": 95,
+      "local/qwen3.6-35b-a3b": 95,
+      "local/qwen3.5-9b": 60
+    }
+  },
+  "eval_2026_12_13": {
+    "set": "105 items from GSM8K, MMLU-Pro, HumanEval, IFEval-style, JSON extraction, AG News; seed 20260101",
+    "passed_of_105": {
+      "local/qwen3.6-35b-a3b (thinking off)": 87,
+      "openai/gpt-oss-20b": 86,
+      "qwen3.8-27b": 86,
+      "local/gpt-oss-20b": 85,
+      "openai/gpt-oss-120b": 85,
+      "MiniMax-M4": 84,
+      "MiniMax-M4-Highspeed": 84,
+      "MiniMax-M3.1-Flash": 83,
+      "MiniMax-M3": 80
+    },
+    "usd_per_1k_tasks": {
+      "openai/gpt-oss-20b": 0.28,
+      "MiniMax-M3": 0.27,
+      "openai/gpt-oss-120b": 0.4,
+      "MiniMax-M3.1-Flash": 0.47,
+      "qwen3.8-27b": 1.86,
+      "MiniMax-M4": 2.58
+    },
+    "note": "All within about 4 points (noise at n=105); math and code are saturated. JSON strict pass 6-8/15 for every model, field recall 0.82-0.89, so validate extracted JSON."
   }
 }

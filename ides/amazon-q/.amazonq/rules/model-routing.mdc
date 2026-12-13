@@ -5,17 +5,22 @@ alwaysApply: true
 
 # Model routing
 
-Full table: `docs/models/MODEL-ROUTER.md` · Prices: `docs/models/cost-catalog.json`
+Full table: `docs/models/MODEL-ROUTER.md` · Prices and worker defaults: `docs/models/cost-catalog.json`
 
 ## Default
 
-| Phase | Model tier |
-|-------|------------|
+| Phase | Model |
+|-------|-------|
 | Sharpen / plan | Thinking (Opus 5) |
-| Implement scoped diff | MiniMax-M3 / Composer Fast |
+| Implement scoped diff | MiniMax-M3 |
 | Locate / explore | fast subagents |
+| PR review | Groq gpt-oss-120b (pr-agent) |
+| Typed gate (keep/drop, pick a source) | Jev; refuse under 0.60 confidence |
+| Volume classify | Groq gpt-oss-20b |
 | Ship verify | Scripts + fast adversarial |
 | Schema / SQL | Opus / db-architect |
+| Private or offline | Local gpt-oss-20b |
+| Embeddings | voyage-4 (default), voyage-4-large (high value), voyage-4-lite (bulk) |
 
 ## Escalation
 
@@ -23,6 +28,6 @@ Full table: `docs/models/MODEL-ROUTER.md` · Prices: `docs/models/cost-catalog.j
 - Never Opus for grep-wide locate
 - Never GPT-5.x for financial/factual synthesis — Sonnet 5
 
-## Cursor session
+## Session
 
-Daily work: **Composer 2.5 Fast**. MCP ≤6 (`mcp-routing.mdc`).
+Daily work: Claude Code on the Claude Pro plan. MCP ≤6 (`mcp-routing.mdc`).
