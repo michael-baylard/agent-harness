@@ -35,3 +35,4 @@ notes:
   - Installs to .agents/skills/ or ~/.cursor/skills per Cursor version
   - Router skill: /ask-harness
   - Harness docs: docs/agents/
+  - Visual: first-party cursor-skills/visual-explainer (curated from nicobailon/visual-explainer). Do not npx --all that repo.

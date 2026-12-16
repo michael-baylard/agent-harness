@@ -13,6 +13,7 @@
 | 2+ independent tickets | `/parallel-work` |
 | Before ship / merge | `ship-check` |
 | Wide grep / locate | `fast-ops` |
+| Diagram / visual plan / 4+ row table | `visual-explainer` |
 
 ## Vendor — Matt Pocock (skills.sh)
 
