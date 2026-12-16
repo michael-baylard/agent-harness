@@ -18,6 +18,7 @@ Read `docs/agents/skills-routing.md` and `HARNESS.md`. Reply with **one recommen
 | "Where is X?" / wide search | `fast-ops` then `caveman-explore` if 15+ hits |
 | Diff review | `caveman-review` · pre-merge → `/code-review` |
 | Vague ask | `/sharpen-query` first |
+| Diagram / visual plan / 4+ row table | `visual-explainer` |
 
 ## Build feature (multi-session)
 
