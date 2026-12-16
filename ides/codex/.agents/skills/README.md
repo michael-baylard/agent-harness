@@ -13,6 +13,7 @@ Sync via `install.ps1` → `.cursor/skills/`
 | `fast-ops` | — | A | rg/fd/ast-grep locate |
 | `setup-harness` | `/setup-harness` | S | One-time repo onboarding |
 | `research-rag` | — | B | Neon pgvector semantic search |
+| `visual-explainer` | — | A | HTML diagrams / plan recaps (nicobailon, curated) |
 
 Platform stack packs: [`platform-skills/`](../platform-skills/) (Terraform, AWS, data/ML)
 
