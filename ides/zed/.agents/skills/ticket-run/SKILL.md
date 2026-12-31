@@ -20,7 +20,7 @@ One Jira ticket gets one folder. That folder holds what the work is, how to do i
 | Never write ticket bodies into | `agent-harness/`, `your-company/`, `your-company-github/` |
 | Skill source of truth | `agent-harness/cursor-skills/ticket-run/` |
 
-The skill lives in `agent-harness`. company ticket facts do not.
+The skill lives in `agent-harness`. Company ticket facts do not.
 
 ## Jira
 

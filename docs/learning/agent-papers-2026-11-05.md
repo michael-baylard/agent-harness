@@ -1,8 +1,8 @@
-# Two agent papers — 5 Nov 2026
+# Two agent papers, 5 Nov 2026
 
-Links he sent. The two arXiv papers are public. 
+Notes on two public arXiv papers.
 
-| Share | Link |
+| Paper | Link |
 |---|---|
 | Interpretable Context Methodology | https://arxiv.org/pdf/2603.16021 |
 | Dream-RSI | https://arxiv.org/html/2609.14858v1 |
