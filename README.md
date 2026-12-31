@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Docs](https://img.shields.io/badge/site-klarix.ai%2Fharness-1c2a4a)](https://klarix.ai/harness)
 
-**Portable workflow OS for AI coding agents.** One phase protocol, curated skills, model router, and 14-IDE installer — drop into any repo in minutes.
+**Portable workflow OS for AI coding agents.** One phase protocol, curated skills, model router, and 14-IDE installer that you drop into any repo.
 
 Make every coding agent follow the same workflow: **sharpen the ask → plan → ship with gates.**
 
@@ -48,13 +48,13 @@ Install once from this repo. Every supported IDE gets the same kit: rules, skill
 
 | Path | Cost | What you get |
 |------|-----:|--------------|
-| DIY harness (Theo benchmark) | 12–16 senior hr ≈ **$1,200–2,400** @ $100/hr | Your conventions, unmaintained |
+| DIY harness (estimate, not measured) | 12–16 senior hr ≈ **$1,200–2,400** @ $100/hr | Your conventions, unmaintained |
 | Consultant agent-ops sprint | **$5,000–15,000** | Their conventions, unmaintained |
 | **Free core (this repo)** | **$0** | Protocol, skills, subagents, router, installer |
 | **[Pro Solo](https://klarix.ai/harness)** | **$49 once** | RAG, full stack packs, live cost catalog, quarterly refresh |
 | **Team 5 / Team 15** | **$199 / $497 mo** | Licensed org rollout, 5 or 15 GitHub seats |
 
-Pro at $49 vs a $1,200 DIY floor ≈ **25–50×** on time saved. Team 5 costs **less than one hour** of a senior engineer per month.
+These are list prices and an hourly estimate, not measured time savings.
 
 **Cursor Pro ($20/mo)** buys the IDE. **Agent Harness** buys the workflow. Complements, not substitutes.
 
