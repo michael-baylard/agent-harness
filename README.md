@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Docs](https://img.shields.io/badge/site-klarix.ai%2Fharness-1c2a4a)](https://klarix.ai/harness)
 
-**Portable workflow OS for AI coding agents.** One phase protocol, curated skills, model router, and 14-IDE installer — drop into any repo in minutes.
+**Portable workflow OS for AI coding agents.** One phase protocol, curated skills, model router, and 14-IDE installer that you drop into any repo.
 
 Make every coding agent follow the same workflow: **sharpen the ask → plan → ship with gates.**
 
