@@ -34,7 +34,7 @@
 | `session-handoff` | `/session-handoff` | S | Keep-list for fresh chat | Saves quality post-compact | Context full |
 | `ship-check` | — | S | Pre-ship verification gates | Collapses model alpha | "Is it done?" |
 | `parallel-work` | `/parallel-work` | A | Independent parallel briefs | Low context per chat vs one 200k session | 2+ unrelated tickets |
-| `fast-ops` | — | A | rg/fd/ast-grep locate | 10× faster than shell recurse | Wide grep |
+| `fast-ops` | — | A | rg/fd/ast-grep locate | Faster than a recursive shell search (not benchmarked) | Wide grep |
 | `setup-harness` | `/setup-harness` | S | One-time repo onboarding | Avoids re-config every chat | New project |
 | `research-rag` | — | B | Semantic search over embedded docs | Beats grep on 50+ MD files | Neon+Doppler wired |
 

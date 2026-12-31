@@ -35,10 +35,10 @@
 
 | Anchor | Value |
 |--------|------:|
-| DIY harness (Theo) | 12–16 hr × $100/hr = **$1,200–2,400** |
+| DIY harness (estimate, not measured) | 12–16 hr × $100/hr = **$1,200–2,400** |
 | Consultant agent-ops sprint | **$5k–15k** |
-| **Pro Solo** | **$49 once** → **25–50×** vs DIY time |
-| **Team 5** | **$199/mo** → ~**15×** if 5 eng × 2 hr/wk saved |
+| **Pro Solo** | **$49 once** |
+| **Team 5** | **$199/mo** |
 
 Full ideation: [klarix `harness-pricing-ideation.md`](https://github.com/michael-baylard/klarix/blob/main/docs/agents/harness-pricing-ideation.md)
 
