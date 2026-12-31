@@ -1,6 +1,6 @@
 ---
 name: ticket-run
-description: Builds a run folder (brief, plan, verify, log) for a Jira ticket and sweeps open tickets assigned to the current user. Use when the user says ticket-run, log this ticket, sweep my tickets, or new Jira ticket, when the user names an issue key such as DTTIC-1629, or when a new Jira ticket shows up in a session.
+description: Builds a run folder (brief, plan, verify, log) for a Jira ticket and sweeps open tickets assigned to the current user. Use when the user says ticket-run, log this ticket, sweep my tickets, or new Jira ticket, when the user names an issue key such as PROJ-123, or when a new Jira ticket shows up in a session.
 last_updated: 2026-11-05
 ---
 
@@ -17,20 +17,20 @@ One Jira ticket gets one folder. That folder holds what the work is, how to do i
 | Rule | Detail |
 |---|---|
 | Write ticket files here only | One folder per issue key, plus `INDEX.md` at the root |
-| Never write ticket bodies into | `agent-harness/`, `cfa/`, `cfa-github/` |
+| Never write ticket bodies into | `agent-harness/`, `your-company/`, `your-company-github/` |
 | Skill source of truth | `agent-harness/cursor-skills/ticket-run/` |
 
-The skill lives in `agent-harness`. Chick-fil-A ticket facts do not.
+The skill lives in `agent-harness`. Company ticket facts do not.
 
 ## Jira
 
 | Fact | Value |
 |---|---|
-| Site | https://cfacorp.atlassian.net |
-| Cloud id | `cfacorp.atlassian.net` |
-| Usual project | `DTTIC` |
+| Site | https://your-company.atlassian.net |
+| Cloud id | `your-company.atlassian.net` |
+| Usual project | `PROJ` |
 
-Do not assume every ticket is `DTTIC`. Use the key the user gives you.
+Do not assume every ticket is `PROJ`. Use the key the user gives you.
 
 **Read only.** Do not transition, edit, or comment on a Jira issue.
 
@@ -98,7 +98,7 @@ Grade 8–9 reading level. Short active sentences. Use a table when there are tw
 
 ## Do not
 
-- Write ticket facts into `agent-harness/`, `cfa/`, or `cfa-github/`
+- Write ticket facts into `agent-harness/`, `your-company/`, or `your-company-github/`
 - Overwrite `brief.md`, `plan.md`, or `verify.md` during a sweep
 - Edit, transition, or comment on a Jira issue
 - Guess a contact, a repo, or an acceptance criterion that the ticket does not state

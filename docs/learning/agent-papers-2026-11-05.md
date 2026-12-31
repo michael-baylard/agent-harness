@@ -1,13 +1,11 @@
-# From Matteo Vaiente — 5 Nov 2026
+# Two agent papers, 5 Nov 2026
 
-Links he sent. The two arXiv papers are public. The two Confluence pages are Chick-fil-A internal. The full notes on those pages are not in this repo.
+Notes on two public arXiv papers.
 
-| Share | Link |
+| Paper | Link |
 |---|---|
-| AICE Experimentation Platform | https://cfacorp.atlassian.net/wiki/spaces/TEAM/folder/7623868490 |
 | Interpretable Context Methodology | https://arxiv.org/pdf/2603.16021 |
 | Dream-RSI | https://arxiv.org/html/2609.14858v1 |
-| Agent Registry | https://cfacorp.atlassian.net/wiki/spaces/TD/pages/7877230620/Agent+Registry |
 
 `ticket-run` is the folder method for a Jira ticket: `brief.md`, `plan.md`, `verify.md`, and `log.md`. Skill: `cursor-skills/ticket-run/`.
 

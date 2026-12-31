@@ -21,7 +21,7 @@ Rules for every skeleton:
 
 | Field | Value |
 |---|---|
-| Key | [<KEY>](https://cfacorp.atlassian.net/browse/<KEY>) |
+| Key | [<KEY>](https://your-company.atlassian.net/browse/<KEY>) |
 | Type | <issue type> |
 | Status | <status> |
 | Assignee | <name or Not on the ticket> |
@@ -169,5 +169,5 @@ Updated by the `ticket-run` skill. One row per folder in this directory.
 
 | Key | Summary | Status | Updated | Next action | Brief |
 |---|---|---|---|---|---|
-| [<KEY>](https://cfacorp.atlassian.net/browse/<KEY>) | <summary> | <status> | <YYYY-MM-DD> | <next action> | [brief](<KEY>/brief.md) |
+| [<KEY>](https://your-company.atlassian.net/browse/<KEY>) | <summary> | <status> | <YYYY-MM-DD> | <next action> | [brief](<KEY>/brief.md) |
 ```
